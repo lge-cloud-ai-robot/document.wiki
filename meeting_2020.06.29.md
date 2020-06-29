@@ -11,7 +11,7 @@ Docker hub
   - 사용자가 ID를 각각 만들어야 함
   - 기관 차원에서 완전 공개하기 어려운 이미지나 테스트 단계 이미지를 모두 올리는 것에 문제가 있을 수 있음
   - 각 기관들끼리 협업하는 느낌이 줄어듬
-**  -> private Docker registry를 만들어 이용**
+  -> private Docker registry를 만들어 이용
 
 DataBase용 도커 이미지를 만드는 것이 좋음
 
